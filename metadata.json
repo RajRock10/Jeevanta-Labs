@@ -1,0 +1,6 @@
+{
+  "name": "Jeevanta Labs — Rejuvenating Lives",
+  "description": "Premium, investor-ready functional wellness and daily rejuvenation brand experience. Reset your mind. Recharge your day.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
